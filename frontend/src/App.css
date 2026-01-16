@@ -1,0 +1,164 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Ant Design Overrides */
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-menu-item-selected {
+  font-weight: 500;
+}
+
+/* Card Styles */
+.ant-card {
+  border-radius: 8px;
+}
+
+.ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Table Styles */
+.ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.ant-table-row:hover {
+  cursor: pointer;
+}
+
+/* Tag Styles */
+.ant-tag {
+  border-radius: 4px;
+}
+
+/* Button Styles */
+.ant-btn {
+  border-radius: 6px;
+}
+
+/* Modal Styles */
+.ant-modal-header {
+  border-radius: 8px 8px 0 0;
+}
+
+.ant-modal-content {
+  border-radius: 8px;
+}
+
+/* Form Styles */
+.ant-form-item-label > label {
+  font-weight: 500;
+}
+
+/* Stat Card Animation */
+.ant-statistic-content {
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover .ant-statistic-content-value {
+  transform: scale(1.02);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Loading Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.loading {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Platform Colors */
+.platform-grabfood {
+  color: #00B14F;
+}
+
+.platform-shopeefood {
+  color: #EE4D2D;
+}
+
+.platform-befood {
+  color: #00A8E8;
+}
+
+/* Status Colors */
+.status-new {
+  color: #1890ff;
+}
+
+.status-confirmed {
+  color: #52c41a;
+}
+
+.status-preparing {
+  color: #faad14;
+}
+
+.status-completed {
+  color: #52c41a;
+}
+
+.status-cancelled {
+  color: #ff4d4f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ant-card-body {
+    padding: 16px;
+  }
+
+  .ant-table {
+    font-size: 13px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .ant-layout-sider,
+  .ant-layout-header {
+    display: none !important;
+  }
+
+  .ant-layout-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
